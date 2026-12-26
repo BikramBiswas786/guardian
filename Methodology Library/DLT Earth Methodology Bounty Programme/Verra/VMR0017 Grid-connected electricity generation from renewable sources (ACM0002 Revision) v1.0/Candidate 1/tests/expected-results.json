@@ -1,0 +1,13 @@
+{
+  "policy": "VMR0017",
+  "version": "4.4.0",
+  "note": "Offline expected results for the issue 7708 cases. Not a Guardian UI recording and not a minted token.",
+  "cases": [
+    {"name": "hydro rehabilitation", "mint_tco2e": 7188, "baseline_tco2e": 7440, "leakage_tco2e": 252},
+    {"name": "hydro weights VT0011", "mint_tco2e": 29950},
+    {"name": "geothermal flash GWP 28", "project_emissions_tco2e": 12000},
+    {"name": "BESS EF_OM", "pe_bess_tco2e": 540},
+    {"name": "power density 3 W/m2", "mint_tco2e": 0},
+    {"name": "TOOL03 option A plus option B", "extra_pe_tco2e": 22.5}
+  ]
+}
