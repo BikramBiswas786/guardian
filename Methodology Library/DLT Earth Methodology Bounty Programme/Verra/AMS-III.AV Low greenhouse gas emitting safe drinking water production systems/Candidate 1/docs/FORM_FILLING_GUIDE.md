@@ -36,14 +36,26 @@ Use v5.0A if the project start date is before 1 July 2027. Use v5.0B if it is on
 
 ## UI evidence in this package
 
-The screenshots in `docs/ui/` show a dry-run of both files: role choice, account approval, the opened project-description form, section 3.5.1, quantification, and the empty monitoring, validation and verification grids. The videos [docs/ui/walkthrough.mp4](ui/walkthrough.mp4) and [docs/ui/submitted-walkthrough.mp4](ui/submitted-walkthrough.mp4) compile the UI captures in sequence (including the clean v5.0A/v5.0B charcoal submissions and the VCS 5771 public-registry test run in `90-a` through `93-a`). They are not separate camera recordings.
+The screenshots in [docs/ui](ui/) are illustrative dry-run captures of the forms, calculation results and issuance workflow. They do not display the version identifiers of the published fungible policies 4.2.6 and 4.2.7. Published identifiers and balances are listed under [Testnet publication evidence](#testnet-publication-evidence).
 
-The recorder files `evidence/VMR0015_v4.2_VCS-v5.0A.record` and `evidence/VMR0015_v4.2_VCS-v5.0B.record` contain the accounts, the charcoal project description with its year-1 calculation, and the rejection of that project. Each replays to integrity total 100. Screenshots `docs/ui/51-a-pd-document.png` and `docs/ui/61-b-pd-document.png` show the submitted project-description documents. Screenshots `docs/ui/52-a-err-calculated.png` and `docs/ui/62-b-err-calculated.png` show the calculated emission-reduction documents. Screenshots `docs/ui/54-a-vcu-issued.png` and `docs/ui/64-b-vcu-issued.png` show the registry Issue VCUs grid for each file with status `Issued` and verified reductions 83.641685221 t CO2e, from which 83 VCUs are minted.
+The recorder files `evidence/VMR0015_v4.2_VCS-v5.0A.record` and `evidence/VMR0015_v4.2_VCS-v5.0B.record` contain the accounts, the charcoal project description with its year-1 calculation, and the rejection of that project. Each replays to integrity total 100.
 
-| Variant | What the files show | Files |
-|---|---|---|
-| v5.0A | Account approval, the opened VCS v5.0A project description, section 3.5.1, and quantification. The grids were opened and were empty. | `evidence/VMR0015_v4.2_VCS-v5.0A.record`, `docs/ui/08` through `docs/ui/28` |
-| v5.0B | The same account path, then the opened VCS v5.0B project description. | `evidence/VMR0015_v4.2_VCS-v5.0B.record`, `docs/ui/40` through `docs/ui/47` |
+| File | Content |
+|---|---|
+| [08-select-role.png](ui/08-select-role.png) | Choosing a role (v5.0A) |
+| [23b-regulatory-three-fields.png](ui/23b-regulatory-three-fields.png) | The three regulatory-surplus questions in v5.0A section 3.5.1 |
+| [45-b-pd-template.png](ui/45-b-pd-template.png) | Project description template (v5.0B) |
+| [73-a-calculation.png](ui/73-a-calculation.png) | Ex-post calculation, 83.641685221 tCO2e (v5.0A) |
+| [75-a-verification.png](ui/75-a-verification.png) | VVB verification report (v5.0A) |
+| [83-b-calculation.png](ui/83-b-calculation.png) | Ex-post calculation, 83.641685221 tCO2e (v5.0B) |
+| [85-b-verification.png](ui/85-b-verification.png) | VVB verification report (v5.0B) |
+| [86-b-vcu-issued.png](ui/86-b-vcu-issued.png) | Issued VCUs for the charcoal case (v5.0B) |
+| [87-b-token-grid-83.png](ui/87-b-token-grid-83.png) | Trust chain for 83 VCUs (v5.0B) |
+| [90-a-vcs5771-pd.png](ui/90-a-vcs5771-pd.png) | VCS 5771 project description (v5.0A) |
+| [91-a-vcs5771-err.png](ui/91-a-vcs5771-err.png) | VCS 5771 calculated emission reductions (v5.0A) |
+| [92-a-vcs5771-vcu-issued.png](ui/92-a-vcs5771-vcu-issued.png) | Issued VCUs for the charcoal case and VCS 5771 (v5.0A) |
+| [93-a-vcs5771-token-grid.png](ui/93-a-vcs5771-token-grid.png) | Trust chain for 710 VCS 5771 VCUs (v5.0A) |
+| [issuance-walkthrough.mp4](ui/issuance-walkthrough.mp4) | Video sequence of dry-run issuance for v5.0A and v5.0B |
 
 v5.0A, choosing a role:
 
@@ -61,39 +73,9 @@ v5.0B, the project description template:
 
 Immediately after verification submission, the ERR grid endpoint returned HTTP 503 for a few seconds on both policies; a follow-up read returned status `Verification submitted`, and `Issue VCUs` then minted token amount `83` with status `Issued`. That transient 503 was a read error during state propagation, not a mint failure.
 
-The screenshots numbered 70 to 77 are the v5.0A dry run, and those numbered 80 to 87 are the v5.0B dry run. For each file they show the policy in dry run, the three Yes/No questions in section 3.5.1, the project description with status Listed, the ex-post emission-reduction document with `ER_final_total` 83.641685221, the monitoring-report document, the verification report with verified reductions 83.641685221, the Issue VCUs grid with status `Issued`, and the trust-chain view of the minted verifiable presentation with token amount 83 and minted 83 / 83.
-
-The video [docs/ui/issuance-walkthrough.mp4](ui/issuance-walkthrough.mp4) is these screenshots in sequence. It is not a separate camera recording. For v5.0A, and then for v5.0B, the order is: dry run, the three section 3.5.1 regulatory questions, calculation, listing, monitoring report, verification, the Issue VCUs grid with status `Issued`, and the trust-chain view with token amount 83.
-
-| Step | v5.0A | v5.0B |
-|---|---|---|
-| Dry run | `docs/ui/70-a-dry-run.png` | `docs/ui/80-b-dry-run.png` |
-| Section 3.5.1 regulatory questions | `docs/ui/71-a-351-regulatory.png` | `docs/ui/81-b-351-regulatory.png` |
-| Calculation | `docs/ui/73-a-calculation.png` | `docs/ui/83-b-calculation.png` |
-| Listing | `docs/ui/72-a-listing.png` | `docs/ui/82-b-listing.png` |
-| Monitoring report | `docs/ui/74-a-mr.png` | `docs/ui/84-b-mr.png` |
-| Verification | `docs/ui/75-a-verification.png` | `docs/ui/85-b-verification.png` |
-| Issue VCUs, status Issued | `docs/ui/76-a-vcu-issued.png` | `docs/ui/86-b-vcu-issued.png` |
-| Trust chain, token amount 83 | `docs/ui/77-a-token-grid-83.png` | `docs/ui/87-b-token-grid-83.png` |
-
-v5.0A, the trust-chain view with token amount 83:
-
-![v5.0A trust chain token amount 83](ui/77-a-token-grid-83.png)
-
-v5.0B, the trust-chain view with token amount 83:
+The v5.0B trust chain for 83 VCUs:
 
 ![v5.0B trust chain token amount 83](ui/87-b-token-grid-83.png)
-
-## Complete index of UI evidence
-
-- **Account registration and project-description form:** [01-after-login.png](ui/01-after-login.png), [02-policies.png](ui/02-policies.png), [03-dry-run-a.png](ui/03-dry-run-a.png), [04-recorder-started.png](ui/04-recorder-started.png), [05-recorder-now.png](ui/05-recorder-now.png), [06-acting-as-menu.png](ui/06-acting-as-menu.png), [07-vu1-role.png](ui/07-vu1-role.png), [08-select-role.png](ui/08-select-role.png), [09-pp-account-form.png](ui/09-pp-account-form.png), [10-after-continue.png](ui/10-after-continue.png), [11-pp-account-filled.png](ui/11-pp-account-filled.png), [12-pp-account-result.png](ui/12-pp-account-result.png), [13-admin-pp-waiting.png](ui/13-admin-pp-waiting.png), [14-admin-pp-approved.png](ui/14-admin-pp-approved.png), [15-admin-pp-approved.png](ui/15-admin-pp-approved.png), [16-vu2-select-role.png](ui/16-vu2-select-role.png), [17-vvb-account-filled.png](ui/17-vvb-account-filled.png), [18-vvb-account-result.png](ui/18-vvb-account-result.png), [19-admin-vvb-approved.png](ui/19-admin-vvb-approved.png), [20-pd-form-top.png](ui/20-pd-form-top.png), [21-pd-methodology.png](ui/21-pd-methodology.png), [22-pd-additionality.png](ui/22-pd-additionality.png), [23-pd-regulatory-surplus.png](ui/23-pd-regulatory-surplus.png), [23b-regulatory-three-fields.png](ui/23b-regulatory-three-fields.png), [24-pd-quantification.png](ui/24-pd-quantification.png), [25-pd-calc-inputs.png](ui/25-pd-calc-inputs.png), [26-mr-grid.png](ui/26-mr-grid.png), [27-vvb-validation-grid.png](ui/27-vvb-validation-grid.png), [28-vvb-verification-grid.png](ui/28-vvb-verification-grid.png), [29-stop-recording-dialog.png](ui/29-stop-recording-dialog.png), [30-save-record-dialog.png](ui/30-save-record-dialog.png), [31-after-save-record.png](ui/31-after-save-record.png), [32-a-recorded-pd.png](ui/32-a-recorded-pd.png), [33-a-recorded-351.png](ui/33-a-recorded-351.png)
-- **v5.0B form and sub-calculations:** [40-b-recorder.png](ui/40-b-recorder.png), [41-b-pp-account.png](ui/41-b-pp-account.png), [42-b-pp-approved.png](ui/42-b-pp-approved.png), [43-b-vvb-account.png](ui/43-b-vvb-account.png), [44-b-vvb-approved.png](ui/44-b-vvb-approved.png), [45-b-pd-template.png](ui/45-b-pd-template.png), [46-b-pd-methodology.png](ui/46-b-pd-methodology.png), [47-b-pd-calc.png](ui/47-b-pd-calc.png), [48-subcalculations.png](ui/48-subcalculations.png)
-- **v5.0A submissions:** [50-a-pd-submitted.png](ui/50-a-pd-submitted.png), [51-a-pd-document.png](ui/51-a-pd-document.png), [52-a-err-calculated.png](ui/52-a-err-calculated.png), [53-a-mr-submitted.png](ui/53-a-mr-submitted.png), [54-a-vcu-issued.png](ui/54-a-vcu-issued.png)
-- **v5.0B submissions:** [60-b-pd-submitted.png](ui/60-b-pd-submitted.png), [61-b-pd-document.png](ui/61-b-pd-document.png), [62-b-err-calculated.png](ui/62-b-err-calculated.png), [63-b-mr-submitted.png](ui/63-b-mr-submitted.png), [64-b-vcu-issued.png](ui/64-b-vcu-issued.png)
-- **v5.0A issuance:** [70-a-dry-run.png](ui/70-a-dry-run.png), [71-a-351-regulatory.png](ui/71-a-351-regulatory.png), [72-a-listing.png](ui/72-a-listing.png), [73-a-calculation.png](ui/73-a-calculation.png), [74-a-mr.png](ui/74-a-mr.png), [75-a-verification.png](ui/75-a-verification.png), [76-a-vcu-issued.png](ui/76-a-vcu-issued.png), [77-a-token-grid-83.png](ui/77-a-token-grid-83.png)
-- **v5.0B issuance:** [80-b-dry-run.png](ui/80-b-dry-run.png), [81-b-351-regulatory.png](ui/81-b-351-regulatory.png), [82-b-listing.png](ui/82-b-listing.png), [83-b-calculation.png](ui/83-b-calculation.png), [84-b-mr.png](ui/84-b-mr.png), [85-b-verification.png](ui/85-b-verification.png), [86-b-vcu-issued.png](ui/86-b-vcu-issued.png), [87-b-token-grid-83.png](ui/87-b-token-grid-83.png)
-- **VCS 5771 public-registry test run (not an issuance claim):** [90-a-vcs5771-pd.png](ui/90-a-vcs5771-pd.png), [91-a-vcs5771-err.png](ui/91-a-vcs5771-err.png), [92-a-vcs5771-vcu-issued.png](ui/92-a-vcs5771-vcu-issued.png), [93-a-vcs5771-token-grid.png](ui/93-a-vcs5771-token-grid.png)
-- **Videos:** [issuance-walkthrough.mp4](ui/issuance-walkthrough.mp4), [subcalculations.mp4](ui/subcalculations.mp4), [submitted-walkthrough.mp4](ui/submitted-walkthrough.mp4), [walkthrough.mp4](ui/walkthrough.mp4)
 
 ## Testnet publication evidence
 
@@ -119,20 +101,9 @@ Both policy variants were imported fresh into Guardian 3.8.1 and published to th
 - VCS 5771 ex-post: BE = ER_final_total = 710.949788145 tCO2e, minted 710.
 - Mirror node: token 0.0.12138999 (v5.0A 4.2.6) and token 0.0.12139027 (v5.0B 4.2.7) each have supply 793, and Project Proponent 0.0.12099949 holds 793 on each.
 
-The screenshots and walkthrough videos under docs/ui/ are earlier walkthrough captures of the same workflow and calculation results. They are not captures of the fungible 4.2.6 and 4.2.7 publications. The published identifiers and balances for the current pair are the table above.
+The published identifiers and balances for the current pair are the table above. The screenshots and video under `docs/ui/` are illustrative dry-run captures.
 
 ### Verra templates and Guardian methodology best practices
 
 - All 12 Verra VCS v5.0A and v5.0B template files are included in `verra-templates/` (4 active forms per variant plus 4 joint templates retained as reference files).
 - Calculations use readable declared formulas with no JavaScript fallback, template advisory text is preserved, repeating records use tables with CSV upload, and multi-section forms use collapsible sections.
-
-### Published-mode UI screenshots and walkthrough
-
-- **Walkthrough video:** [vmr0015-testnet-walkthrough.mp4](ui/vmr0015-testnet-walkthrough.mp4)
-- [testnet-01-published-policies.png](ui/testnet-01-published-policies.png) — Guardian Policies list showing VMR0015 v5.0A (`4.2.6`) and v5.0B (`4.2.7`) in `Published` status.
-- [testnet-02-a-pp-pd-mr-err.png](ui/testnet-02-a-pp-pd-mr-err.png) — Project Proponent view on published v5.0A showing calculated Ex-Ante and Ex-Post Emission Reductions (ERR).
-- [testnet-03-a-vvb-val-ver.png](ui/testnet-03-a-vvb-val-ver.png) — VVB view on published v5.0A showing the VCS Validation/Verification Report workflow.
-- [testnet-04-a-sr-vcu-issued-vp.png](ui/testnet-04-a-sr-vcu-issued-vp.png) — Standard Registry `Issue VCUs` view on published v5.0A showing `VER-CHAR-V50A-003` (`ER verified = 83.641685221`, `Issued`).
-- [testnet-04b-a-sr-vps.png](ui/testnet-04b-a-sr-vps.png) — Standard Registry `VPs` view on published v5.0A showing the minted VP hash and TrustChain link.
-- [testnet-05-b-sr-vcu-issued-vp.png](ui/testnet-05-b-sr-vcu-issued-vp.png) — Standard Registry view on published v5.0B (`4.2.7`).
-- [testnet-06-tokens-onchain.png](ui/testnet-06-tokens-onchain.png) — Guardian Hedera Tokens page showing live testnet tokens `0.0.12138999` (v5.0A) and `0.0.12139027` (v5.0B).
