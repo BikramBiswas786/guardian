@@ -63,6 +63,7 @@ Project Participant (PP)              VVB                               Standard
 - **Validation Report:** `VCS Validation Report Template, v5.0A` (`#2701351b-cb11-4d9d-b596-b7756388bccc`).
 - **Verification Report:** `VCS Verification Report Template, v5.0A` (`#7623bcb9-cdfb-4275-8aae-74efc6930fe6`).
 - **Templates folder:** `verra-templates/` packages all 12 Verra VCS v5.0 templates (4 v5.0A for projects starting before 1 July 2027, 4 v5.0B for projects starting on or after 1 July 2027, and the 4 joint templates as reference files only).
+- **Template effective dates:** The template files are shipped exactly as published by Verra and are not edited. Six of them state that v5.0A applies to a project start date before 1 January 2027, because they were issued before Verra moved the VCS Version 5 effective date to 1 July 2027 (Verra, "New Effective Date for VCS Version 5", 27 October 2026, https://verra.org/new-effective-date-for-vcs-version-5/). The policies apply the current rule: v5.0A for a project start date before 1 July 2027 and v5.0B for a start date on or after 1 July 2027, enforced at runtime by the project start-date guard.
 
 ## Calculation Engine Summary
 
