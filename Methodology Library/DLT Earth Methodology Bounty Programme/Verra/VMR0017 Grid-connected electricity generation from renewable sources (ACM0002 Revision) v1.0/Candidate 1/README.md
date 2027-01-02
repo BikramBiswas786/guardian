@@ -4,6 +4,8 @@
 
 This Guardian policy digitizes [Verra VMR0017 v1.0](https://verra.org/methodologies/vmr0017-grid-connected-electricity-generation-from-renewable-sources-acm0002-revision-v1-0/) (*Grid-connected electricity generation from renewable sources (ACM0002 Revision)*), used with CDM ACM0002 v22.0 and aligned with VCS Standard v5.0, VT0011, VT0008 and CDM TOOL03. It records projects that generate electricity from renewable sources and supply it to a grid. A Project Participant documents the plant and its metered generation, an independent Validation and Verification Body (VVB) validates the project and verifies the emission reductions, and the Standard Registry issues verified carbon units (VCUs).
 
+For a complete end-to-end walkthrough of schemas, LaTeX calculation logic, and role actions with annotated Dry Run screenshots, see the [VMR0017 Guardian User Flow Guide (PDF)](docs/VMR0017_Guardian_User_Flow_Guide.pdf).
+
 ## Contents
 
 - [Overview](#overview)
@@ -106,20 +108,20 @@ Both policy files enforce the same date rule on initial submission and on revisi
 
 ## Step-by-Step by Role
 
-The screenshots below are illustrative dry-run captures of the VMR0017 forms and workflow. They do not show the version identifiers of the published pair; the current publication evidence is listed under [Testnet Publication Evidence](#testnet-publication-evidence).
+The screenshots below are Dry Run captures of the current VMR0017 policy (v4.12.12 / v4.12.13) on Guardian 3.8.1. For the complete 26-step Registration, Validation, Monitoring, Verification, and Issuance visual guide, see the [VMR0017 Guardian User Flow Guide (PDF)](docs/VMR0017_Guardian_User_Flow_Guide.pdf).
 
 ### Project Participant
 
 1. Choose **Project Participant**, submit the profile, and wait for registry approval.
 2. Add the geographic location and monitoring period, then open **Projects** and create the project description.
 
-![VMR0017 VCS project description sections](docs/ui/02-vcs-form.png)
+![VMR0017 VCS project description sections](docs/guide-images/12-pp-pd-form.jpg)
 
 3. Once the Standard Registry has opened validation, assign a VVB to the project.
 4. Create a monitoring report for the validated project. Enter the project type, technology and income class, add monthly meter readings, fuel consumption and any battery storage events, and submit it.
 5. Assign the monitoring report to a VVB. If a project or report is rejected, revise it from the rejected-document tab and resubmit.
 
-![VMR0017 monitoring reports](docs/ui/14-pp-reports-er-and-dup-rejected.png)
+![VMR0017 monitoring reports](docs/guide-images/25-sr-monitoring-reports.jpg)
 
 6. After issuance, open **Tokens** to view the received VCUs.
 
@@ -130,7 +132,7 @@ The screenshots below are illustrative dry-run captures of the VMR0017 forms and
 3. Open the assigned monitoring report, confirm the calculated emission reductions, and select **Verify** or **Reject**.
 4. Submit the VCS Verification Report for the verified monitoring report.
 
-![VMR0017 VVB verification and validation](docs/ui/16-vvb-reports-queue.png)
+![VMR0017 VVB verification and validation](docs/guide-images/23-vvb-approve-report.jpg)
 
 ### Standard Registry
 
@@ -139,11 +141,11 @@ The screenshots below are illustrative dry-run captures of the VMR0017 forms and
 3. In **Monitoring reports**, select **Approve** after the Positive verification report is linked, or reject the report with a reason.
 4. Open **VPs** to review the issued verifiable presentations.
 
-![VMR0017 minted VCUs](docs/ui/19-sr-vps-minted-7188-and-25986.png)
+![VMR0017 minted VCUs](docs/guide-images/26-sr-vps.jpg)
 
 5. Open **Trustchain** to inspect the credentials supporting an issuance.
 
-![VMR0017 trust chain](docs/ui/20-sr-trustchain.png)
+![VMR0017 trust chain](docs/guide-images/27-sr-trustchain.jpg)
 
 ## Calculation
 
@@ -182,6 +184,8 @@ The packaged `4.12.12` and `4.12.13` policies match the published policies in ca
 | [docs/TEST-DATA.md](docs/TEST-DATA.md) | Test matrix, real registry comparison and walkthrough index. |
 | [docs/BEST_PRACTICES.md](docs/BEST_PRACTICES.md) | Best-practices conformance. |
 | [docs/images/](docs/images/) | Workflow diagram as a PNG image and an editable draw.io file. |
+| [docs/VMR0017_Guardian_User_Flow_Guide.pdf](docs/VMR0017_Guardian_User_Flow_Guide.pdf) | Complete 23-page Guardian User Flow Guide covering schemas, pure-LaTeX calculation logic, and annotated Dry Run steps. |
+| [docs/guide-images/](docs/guide-images/) | Annotated Guardian 3.8.1 Dry Run screenshots used in the User Flow Guide and README. |
 | [docs/schemas/](docs/schemas/) | Complete schema workbooks for the v5.0A and v5.0B policies. |
 | [docs/ui/](docs/TEST-DATA.md#4-ui-walkthrough-screenshots--video) | Illustrative dry-run screenshots. |
 | [verra-templates/](verra-templates/) | Twelve official Verra VCS v5.0 templates: four v5.0A, four v5.0B and four joint templates retained as reference files. |
