@@ -6,8 +6,8 @@ These follow the published methodology text.
 
 One version pair, one file per Verra VCS v5.0 template set, with runtime `2027-07-01` project start-date enforcement in `pp_project_description_input_check`:
 
-- `policy/VMR0015_v4.2.2_VCS-v5.0A.policy` (version `4.2.2`) for a project start date before 1 July 2027
-- `policy/VMR0015_v4.2.3_VCS-v5.0B.policy` (version `4.2.3`) for a project start date on or after 1 July 2027
+- `policy/VMR0015_v4.2.6_VCS-v5.0A.policy` (version `4.2.6`) for a project start date before 1 July 2027
+- `policy/VMR0015_v4.2.7_VCS-v5.0B.policy` (version `4.2.7`) for a project start date on or after 1 July 2027
 
 Earlier versions are not part of this submission.
 
