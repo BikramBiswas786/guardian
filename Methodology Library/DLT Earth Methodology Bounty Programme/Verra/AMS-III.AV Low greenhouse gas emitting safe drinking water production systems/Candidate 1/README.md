@@ -6,6 +6,8 @@ This Guardian policy digitizes [Verra VMR0015 v1.0](https://verra.org/methodolog
 
 The policy uses Verra VCS v5.0 templates as its forms. This folder contains the only version pair in the submission. A test run of this policy is not a Verra-approved project and does not issue a real VCU.
 
+For a complete end-to-end walkthrough of schemas, equations, and role actions with annotated Dry Run screenshots, see the [VMR0015 Guardian User Flow Guide (PDF)](docs/VMR0015_Guardian_User_Flow_Guide.pdf).
+
 ## Contents
 
 - [Overview](#overview)
@@ -103,7 +105,7 @@ Each policy defines a fungible Hedera token named **VCU VMR0015**, with symbol *
 
 ## Step-by-Step by Role
 
-The screenshots below are illustrative dry-run captures of the VMR0015 forms and workflow. They do not show the version identifiers of the published pair; the current publication evidence is listed under [Testnet Publication Evidence](#testnet-publication-evidence).
+The screenshots below are Dry Run captures of the current VMR0015 policy (v4.2.6 / v4.2.7) on Guardian 3.8.1. For the complete 31-step Ex-Ante and Ex-Post visual guide, see the [VMR0015 Guardian User Flow Guide (PDF)](docs/VMR0015_Guardian_User_Flow_Guide.pdf).
 
 ### Project Proponent
 
@@ -111,12 +113,12 @@ The screenshots below are illustrative dry-run captures of the VMR0015 forms and
 2. Open **Project descriptions** and create a project description. In each section, set the section status to Completed or to Not applicable with a justification. Enter the water-project data, baseline fuels and survey records in the quantification section.
 3. Assign the VVB. If the project description is rejected, select **Revise**, correct it, and resubmit.
 
-![VMR0015 project description](docs/ui/90-a-vcs5771-pd.png)
+![VMR0015 project description](docs/guide-images/13-pp-pd-submitted.jpg)
 
 4. After registration, open **Monitoring reports** and submit a monitoring report for the project, including monitored water, device functionality and sampling records.
 5. Open **Emission reductions (ERR)** to review the calculated result.
 
-![VMR0015 calculated emission reductions](docs/ui/73-a-calculation.png)
+![VMR0015 calculated emission reductions](docs/guide-images/23-pp-expost-calc.jpg)
 
 6. After the registry approves verification, submit the VCU request from **Verification reports**. Open **Trust chain** to review issued credits.
 
@@ -128,7 +130,7 @@ See the [form-filling guide](docs/FORM_FILLING_GUIDE.md) for detailed input inst
 2. Open **Project descriptions**, review the listed project, and submit the validation report. Approve or reject the project.
 3. Open **Monitoring reports**, review the monitored data and calculated reductions, and submit the verification report. Approve or reject the monitoring report.
 
-![VMR0015 VVB verification](docs/ui/75-a-verification.png)
+![VMR0015 VVB verification](docs/guide-images/26-vvb-add-verification.jpg)
 
 4. If the registry rejects a validation or verification report, use **Revise** and submit the corrected report.
 
@@ -139,11 +141,11 @@ See the [form-filling guide](docs/FORM_FILLING_GUIDE.md) for detailed input inst
 3. Review **Monitoring reports** and **Verification reports**. If a verification report is rejected, use **Re-open for verification** on the emission-reduction record to allow a new verification.
 4. In **Issue VCUs**, select **Issue VCUs**.
 
-![VMR0015 issuance of VCUs](docs/ui/92-a-vcs5771-vcu-issued.png)
+![VMR0015 issuance of VCUs](docs/guide-images/30-sr-vcu-issued.jpg)
 
 5. Open **VPs** or **Trust chain** to inspect the credentials supporting the issued tokens.
 
-![VMR0015 trust chain](docs/ui/93-a-vcs5771-token-grid.png)
+![VMR0015 trust chain](docs/guide-images/32-sr-trustchain.jpg)
 
 ## Calculation
 
@@ -167,6 +169,8 @@ A public-registry real-data test run on VCS 5771 (*Thirst for Life: A Clean Wate
 | [`docs/FORM_FILLING_GUIDE.md`](<docs/FORM_FILLING_GUIDE.md>) | Roles, workflow and how to fill the forms. |
 | [docs/ui/](docs/FORM_FILLING_GUIDE.md#ui-evidence-in-this-package) | Illustrative dry-run screenshots and the [issuance walkthrough video](docs/ui/issuance-walkthrough.mp4), indexed in the form-filling guide. |
 | [docs/images/](docs/images/) | Workflow diagram as a PNG image and an editable draw.io file. |
+| [docs/VMR0015_Guardian_User_Flow_Guide.pdf](docs/VMR0015_Guardian_User_Flow_Guide.pdf) | Complete 26-page Guardian User Flow Guide covering schemas, calculation logic, and annotated Ex-Ante / Ex-Post Dry Run steps. |
+| [docs/guide-images/](docs/guide-images/) | Annotated Guardian 3.8.1 Dry Run screenshots used in the User Flow Guide and README. |
 | [docs/schemas/](docs/schemas/) | Complete schema workbooks for the v5.0A and v5.0B policies. |
 | [`evidence/VMR0015_v4.2_VCS-v5.0A.record`](<evidence/VMR0015_v4.2_VCS-v5.0A.record>) | Recorder file for the v5.0A charcoal walkthrough: accounts, one submitted project description (year-1 `emissionReduction` 79.184752769), and rejection. Replays to integrity total 100. |
 | [`evidence/VMR0015_v4.2_VCS-v5.0B.record`](<evidence/VMR0015_v4.2_VCS-v5.0B.record>) | Recorder file for the v5.0B charcoal walkthrough: accounts, one submitted project description (year-1 `emissionReduction` 79.184752769), and rejection. Replays to integrity total 100. |
