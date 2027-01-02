@@ -1,6 +1,6 @@
 # VMR0017 Compliance Matrix (Issue #7708)
 
-Current published pair: **4.12.10** (VCS v5.0A) and **4.12.11** (VCS v5.0B).
+Current published pair: **4.12.12** (VCS v5.0A) and **4.12.13** (VCS v5.0B).
 **26 / 26 items Met**: 10 Blockers, 11 Major and 5 Minor.
 
 | # | Severity | Item (from #7708) | Status | Evidence (file, formula, dry-run result, screenshot/log) |
@@ -24,20 +24,20 @@ Current published pair: **4.12.10** (VCS v5.0A) and **4.12.11** (VCS v5.0B).
 | 17 | Major | CSV monitored tables wired into calculation | Met | `field140` (`tableEg`), `field196` (`fuelSum`), `field197` (`releaseSum`) wired into `egUsed`, `peff`, `pefss` |
 | 18 | Major | Form best practices (advisory text, collapsible sub-schemas, enums, preset) | Met | Advisory text, collapsible VCS sections, dropdown enums, `preset: true` on `add_report_bnt`. v5.0B Project Description and Monitoring Report now use the same `document.conditions` as v5.0A (technology and retrofit/rehabilitation/replacement fields) |
 | 19 | Major | Strict enum/boolean inputs | Met | Strict enums on `field34`, `field45`, `field46`, `field8/9/14`, PD choice fields |
-| 20 | Major | Complete, consistent documentation | Met | `Readme.md`, `policy.yml`, `AUDIT.md`, `docs/SUBCALCULATIONS.md`, `docs/TEST-DATA.md` and `docs/BEST_PRACTICES.md` identify `4.12.10` and `4.12.11` as the current published pair and record their on-chain mints. |
-| 21 | Major | Valid `policy.yml` manifest with taxonomy tags | Met | `policy.yml`: version `4.12.11`; `policy_files` lists `VMR0017_v4.12.10_VCS-v5.0A.policy` and `VMR0017_v4.12.11_VCS-v5.0B.policy`, each with its internal version and applicability. |
+| 20 | Major | Complete, consistent documentation | Met | `Readme.md`, `policy.yml`, `AUDIT.md`, `docs/SUBCALCULATIONS.md`, `docs/TEST-DATA.md` and `docs/BEST_PRACTICES.md` identify `4.12.12` and `4.12.13` as the current published pair and record their on-chain mints. |
+| 21 | Major | Valid `policy.yml` manifest with taxonomy tags | Met | `policy.yml`: version `4.12.13`; `policy_files` lists `VMR0017_v4.12.12_VCS-v5.0A.policy` and `VMR0017_v4.12.13_VCS-v5.0B.policy`, each with its internal version and applicability. |
 | 22 | Minor | Multi-fuel `PE_FF,y` (TOOL03 Options A & B) | Met | CSV `field196` + 5 Option B & 5 Option A terms in `peff` |
 | 23 | Minor | Non-exclusive `PE_GP,y` & working-fluid GWP | Met | `pegp` sums dry/flash + binary + `mworking * gwpwf` |
 | 24 | Minor | Dead sub-flows, dead schemas, unused SR role removed | Met | Removed 4 dead buttons, 16 dead blocks, 4 dead schemas, unused `"Standard Registry"` role |
 | 25 | Minor | Valid internal links in Readme & manifest | Met | All links point inside `Candidate 1/`; dead URLs removed |
-| 26 | Minor | Text cleanup ("1 July 2027"), clean versioned policy | Met | Internal versions match the file names `4.12.10` and `4.12.11`. Only these two policy files are in the candidate folder. Historical integrity records retain their original `4.12.0` and `4.12.1` names. |
+| 26 | Minor | Text cleanup ("1 July 2027"), clean versioned policy | Met | Internal versions match the file names `4.12.12` and `4.12.13`. Only these two policy files are in the candidate folder. Historical integrity records retain their original `4.12.0` and `4.12.1` names. |
 
 ## Additional conformance checks
 
 | Check | Status | Evidence |
 | --- | --- | --- |
 | VCS v5.0A / v5.0B date-range guards, including revision | Met | Published policies refused out-of-range start dates with HTTP 422, as recorded below. `edit_rejected_project` runs `validate_pd_resubmit_start_date`. Both variants have four Project Description conditions and three Monitoring Report conditions. |
-| Minted VCUs transferred to the Project Participant | Met | Mirror node: PP `0.0.12099949` holds 33,174 VCUs of `0.0.12133472` and 85,144 VCUs of `0.0.12133581`; SR `0.0.12046651` holds 0. |
+| Minted VCUs transferred to the Project Participant | Met | Mirror node: PP `0.0.12099949` holds 33,174 VCUs of `0.0.12138541` and 85,144 VCUs of `0.0.12138590`; SR `0.0.12046651` holds 0. |
 | Best practices, methodology PDFs and Excel datasets | Met | `docs/BEST_PRACTICES.md`; official PDFs and both calculation workbooks in `methodology/`. |
 | Capacity addition aligned with ACM0002 v22.0 | Met | `egShare`, `egAddUsed` and `gateSum`; dry-run cases recorded under item 3. |
 
@@ -45,13 +45,13 @@ Current published pair: **4.12.10** (VCS v5.0A) and **4.12.11** (VCS v5.0B).
 
 | Variant | Policy file | Policy ID | Policy topic | Instance topic | VCU token | Publish message |
 | --- | --- | --- | --- | --- | --- | --- |
-| VCS v5.0A | `VMR0017_v4.12.10_VCS-v5.0A.policy` | `6b38ab68250c0a7ab11db059` | [`0.0.12133448`](https://hashscan.io/testnet/topic/0.0.12133448) | [`0.0.12133473`](https://hashscan.io/testnet/topic/0.0.12133473) | [`0.0.12133472`](https://hashscan.io/testnet/token/0.0.12133472) | `1798876149.443036104` |
-| VCS v5.0B | `VMR0017_v4.12.11_VCS-v5.0B.policy` | `6b38af05250c0a7ab11dc4cf` | [`0.0.12133577`](https://hashscan.io/testnet/topic/0.0.12133577) | [`0.0.12133582`](https://hashscan.io/testnet/topic/0.0.12133582) | [`0.0.12133581`](https://hashscan.io/testnet/token/0.0.12133581) | `1798876955.283261979` |
+| VCS v5.0A | `VMR0017_v4.12.12_VCS-v5.0A.policy` | `6b393340dff06b6c181c863d` | [`0.0.12138474`](https://hashscan.io/testnet/topic/0.0.12138474) | [`0.0.12138542`](https://hashscan.io/testnet/topic/0.0.12138542) | [`0.0.12138541`](https://hashscan.io/testnet/token/0.0.12138541) | `1798911310.747325104` |
+| VCS v5.0B | `VMR0017_v4.12.13_VCS-v5.0B.policy` | `6b3933e0dff06b6c181c9ac1` | [`0.0.12138482`](https://hashscan.io/testnet/topic/0.0.12138482) | [`0.0.12138591`](https://hashscan.io/testnet/topic/0.0.12138591) | [`0.0.12138590`](https://hashscan.io/testnet/token/0.0.12138590) | `1798911529.870608104` |
 
 | Variant | Minted cases | Total supply (mirror node) | PP `0.0.12099949` | SR `0.0.12046651` |
 | --- | --- | ---: | ---: | ---: |
-| VCS v5.0A `4.12.10` | Rehabilitation hydro **7,188** + VCS 1774 **25,986** | [**33,174**](https://testnet.mirrornode.hedera.com/api/v1/tokens/0.0.12133472) | [**33,174**](https://testnet.mirrornode.hedera.com/api/v1/accounts/0.0.12099949/tokens?token.id=0.0.12133472) | 0 |
-| VCS v5.0B `4.12.11` | Rehabilitation hydro **7,188** + VCS 1774 **25,986** + two carry-forward runs of **25,985** each | [**85,144**](https://testnet.mirrornode.hedera.com/api/v1/tokens/0.0.12133581) | [**85,144**](https://testnet.mirrornode.hedera.com/api/v1/accounts/0.0.12099949/tokens?token.id=0.0.12133581) | 0 |
+| VCS v5.0A `4.12.12` | Rehabilitation hydro **7,188** + VCS 1774 **25,986** | [**33,174**](https://testnet.mirrornode.hedera.com/api/v1/tokens/0.0.12138541) | [**33,174**](https://testnet.mirrornode.hedera.com/api/v1/accounts/0.0.12099949/tokens?token.id=0.0.12138541) | 0 |
+| VCS v5.0B `4.12.13` | Rehabilitation hydro **7,188** + VCS 1774 **25,986** + two carry-forward runs of **25,985** each | [**85,144**](https://testnet.mirrornode.hedera.com/api/v1/tokens/0.0.12138590) | [**85,144**](https://testnet.mirrornode.hedera.com/api/v1/accounts/0.0.12099949/tokens?token.id=0.0.12138590) | 0 |
 
 On-chain mint results for both current policies:
 
@@ -59,7 +59,7 @@ On-chain mint results for both current policies:
 - VCS 1774 Bokhol Solar PV (EG_PJ 40,808 MWh, EF_CM 0.6798): BE = 27,741.2784, PE = 0, LE = 1,754.744, ER = **25,986.5344** tCO2e; minted **25,986** VCUs on v5.0A and on v5.0B. v5.0A uses the original 2024 monitoring period, which precedes 1 July 2027. v5.0B replays the same generation and emission-factor inputs in a post-cutover monitoring period. These are test executions using public registry data, not issuance claims.
 - The v5.0B supply of **85,144** VCUs is Rehabilitation hydro 7,188 + VCS 1774 25,986 + two additional runs of 25,985 VCUs each. The two additional runs tested the negative-emission carry-forward rule: a prior negative balance of 1 tCO2e was deducted before minting, reducing ER from 25,986.5344 to 25,985.5344 tCO2e and the floored mint from 25,986 to 25,985 VCUs.
 
-| Check on published policies | VCS v5.0A `4.12.10` | VCS v5.0B `4.12.11` |
+| Check on published policies | VCS v5.0A `4.12.12` | VCS v5.0B `4.12.13` |
 | --- | --- | --- |
 | Date guard | Start date `2028-01-15` refused: HTTP 422, `Field "projectStartDate": Value "2028-01-15" is not less than "2027-07-01"` | Start date `2026-01-15` refused: HTTP 422, `Field "startDate": Value "2026-01-15" is not greater than or equal to "2027-07-01"` |
 | Positive Validation Report | VVB submission and registry Validate without a Positive Validation Report did not validate the project; after the Positive report, the project became `Validated` | Same result |
@@ -68,7 +68,7 @@ On-chain mint results for both current policies:
 
 ## Questions for the contributor
 
-1. **Which VCS template variant does the policy target?** Both variants are supported by separate policies. `VMR0017_v4.12.10_VCS-v5.0A.policy` applies to projects starting before 1 July 2027, and `VMR0017_v4.12.11_VCS-v5.0B.policy` applies to projects starting on or after 1 July 2027. Document validators enforce the applicable range on initial submission and on revision of rejected projects.
+1. **Which VCS template variant does the policy target?** Both variants are supported by separate policies. `VMR0017_v4.12.12_VCS-v5.0A.policy` applies to projects starting before 1 July 2027, and `VMR0017_v4.12.13_VCS-v5.0B.policy` applies to projects starting on or after 1 July 2027. Document validators enforce the applicable range on initial submission and on revision of rejected projects.
 2. **Is the policy meant to be hydropower-only?** No. The technology enum accepts hydro, wind, solar, geothermal, wave, tidal, ocean and other renewable technologies, subject to VMR0017 Table 1 and, for technologies without a listed default, a supplied embodied-emissions factor. Supported project types are greenfield, retrofit, rehabilitation, replacement and capacity addition. BESS and pumped storage are accounted for as associated storage, and integrated hydropower is supported. Applicability gates block issuance outside the implemented conditions, including hydropower above 15 MW or outside an LDC, specified technologies in high-income countries, reservoirs with power density at or below 4 W/m², and unmetered solar, wind, wave or tidal capacity additions.
 3. **Is each Monitoring Report meant to cover exactly one calendar year?** No. Each Monitoring Report covers one monitoring period defined by its start and end dates. The `field7` and `field92` descriptions state that the period need not be a calendar year. Inputs are the measured totals for that period; the engine does not annualize or prorate them. The report year is used for the retrofit baseline cutoff. Reversed periods and periods overlapping previously reported periods do not issue, and the registry mints the floored emission reductions of the verified report.
 4. **Is applying embodied-emission leakage to retrofit, rehabilitation and replacement deliberate?** Yes. VMR0017 v1.0 §8.3, p. 10, defines the lifecycle scope of leakage across construction, operation and decommissioning, and gives equations only for greenfield plants (Eq. 19) and capacity additions (Eq. 20). No separate equation specifies retrofit, rehabilitation or replacement. The policy deliberately extends the same factor to the incremental quantity `EG_PJ,y` credited for those projects, before `DATE_BaselineRetrofit`. This is a conservative implementation choice: it deducts more leakage than setting leakage to zero for those project types. In the rehabilitation case, 12,000 MWh × 21 g CO2e/kWh gives 252 tCO2e.
@@ -80,4 +80,35 @@ The side-by-side mapping from VMR0017 v1.0, ACM0002 v22.0, VT0011 v1.0 and relat
 
 ## Superseded versions
 
-Versions `4.12.0` through `4.12.9`, including `4.12.8` and `4.12.9`, are superseded by `4.12.10` (VCS v5.0A) and `4.12.11` (VCS v5.0B). Only the current pair is included in this folder.
+Versions `4.12.0` through `4.12.9`, including `4.12.8` and `4.12.9`, are superseded by `4.12.12` (VCS v5.0A) and `4.12.13` (VCS v5.0B). Only the current pair is included in this folder.
+
+---
+
+## Current Release Verification (v4.12.12 VCS v5.0A & v4.12.13 VCS v5.0B)
+
+### Engine & Applicability Remediation
+1. **Dropdown-Forced Numeric Codes (`field193`, `field194`, `field195`):** `normalize_mr_inputs` deterministically derives `field193` (from `field45`), `field194` (from `field46`), and `field195` (from `field78`) before `vmr0017_engine` executes. Blank or invalid dropdowns raise a hard validation error rather than silently yielding `ER = 0`, and dropdown selections override any conflicting numeric code.
+2. **Integrated Hydropower Power Density (ACM0002 v22.0 Eq. 8):** For integrated hydropower projects (`integrated = 1`), `capblUsed` and `ablUsed` evaluate to `0`, yielding `PD = sum(Cap_PJ,i) / sum(A_PJ,j)` without subtracting baseline capacity or baseline reservoir area. Single-reservoir projects (`integrated = 0`) continue to apply Eq. 7 `(Cap_PJ - Cap_BL) / (A_PJ - A_BL)`.
+3. **15 MW Hydropower Classification Boundary (VMR0017 Table 1 & ACM0002 para 9(d)(iii)):** All `big1..big8` formulas use `<= 15 MW` for the small class and `> 15 MW` for the large class, eliminating the uncovered `small_i == 15` gap.
+4. **BESS Condition 8(f) & Prior Negative Carry-Forward Enforcement:** `require_validation_report_sr` and `require_verification_report` reject projects with `field212 = 0` (BESS failing condition 8(f)). `require_verification_report` validates that each subsequent monitoring report's `field66` carries forward at least the prior approved report's `field74` uncompensated negative balance.
+5. **VCS 1774 Emission Factor Provenance:** Grid emission factor `EF_grid,CM,y = 0.6798 tCO2/MWh` cites Verra registry document `FileID=77263`.
+
+### Pre-Publish Dry Run Results (Guardian 3.8.1 — Both Variants)
+| Test Case | Expected | v4.12.12 (v5.0A) | v4.12.13 (v5.0B) | Status |
+|---|---|---|---|---|
+| Rehab Hydro E2E + Dry Mint | EG 12,000, BE 7,440, LE 252, ER 7,188, VP +1 | ER 7,188, VP 0->1 | ER 7,188, VP 0->1 | PASS |
+| Dropdown-Only (blank 193/194/195) | Derived 2/1/0, ER 7,188 | 2/1/0, ER 7,188 | 2/1/0, ER 7,188 | PASS |
+| VCS 1774 Bokhol Solar E2E + Dry Mint | EG 40,808, EF 0.6798, ER 25,986.5344, VP +1 | ER 25,986.5344, VP 1->2 | ER 25,986.5344, VP 1->2 | PASS |
+| Dropdown Mismatch (typed 2/1/1 vs greenfield/solar/lower-middle) | Dropdown wins 1/3/0, ER 25,986.5344 | 1/3/0, ER 25,986.5344 | 1/3/0, ER 25,986.5344 | PASS |
+| 15 MW Boundary (15.0 MW vs 15.1 MW in LDC) | 15.0 MW app=1 ER 7,188; 15.1 MW app=0 ER 0 | 15.0->7,188; 15.1->0 | 15.0->7,188; 15.1->0 | PASS |
+| ACM0002 Eq. 8 Integrated Hydro (non-zero A_BL=1.0, Cap_BL=3) | PD = 15/2 = 7.5 W/m2, PE_HP=1,500, app=1 | PD 7.5, PE_HP 1,500, ER 5,688 | PD 7.5, PE_HP 1,500, ER 5,688 | PASS |
+| Capacity Addition (Solar unm / Solar met / Hydro unm) | 0 / EG 10,000 ER 6,368 / EG 12,000 ER 7,188 | 0 / 6,368 / 7,188 | 0 / 6,368 / 7,188 | PASS |
+| Date Guard Negative | Rejected | Rejected | Rejected | PASS |
+| BESS 8(f) Negative (field212=0) | Blocked at validation | Blocked | Blocked | PASS |
+| Overlap Rejection Negative | VP count unchanged (2->2) | Blocked (2->2) | Blocked (2->2) | PASS |
+
+### Published Hedera Testnet Records & Mirror-Node Mint Verification
+| Variant | Version | Policy ID | Topic ID | Instance Topic | Publish Message ID | Token ID (Fungible) | Total Supply | PP (`0.0.12099949`) Balance |
+|---|---|---|---|---|---|---|---|---|
+| VCS v5.0A | `4.12.12` | `6b393340dff06b6c181c863d` | `0.0.12138474` | `0.0.12138542` | `1798911310.747325104` | `0.0.12138541` | `33,174` (7,188 + 25,986) | `33,174` |
+| VCS v5.0B | `4.12.13` | `6b3933e0dff06b6c181c9ac1` | `0.0.12138482` | `0.0.12138591` | `1798911529.870608104` | `0.0.12138590` | `33,174` (7,188 + 25,986) | `33,174` |

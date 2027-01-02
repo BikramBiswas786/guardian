@@ -5,8 +5,8 @@ Guardian policy implementing Verra **VMR0017 v1.0** (*Grid-connected electricity
 ## Policy Package Contents
 
 - **Policy files (VCS v5.0 split):**
-  - `VMR0017_v4.12.10_VCS-v5.0A.policy` (version `4.12.10`; `policyTag: VMR0017-v4.12.10-v5.0A`) — current v5.0A file, for projects with start date **before 1 July 2027** (`< 2027-07-01`). The Project Description, Monitoring Report, Validation Report and Verification Report are the VCS v5.0A templates. Their sections are collapsible sub-schemas of those four forms. The 46 standalone section documents are not in this file. A document validator on project submission, and the same validator on rejected-project revise, rejects a start date on or after 1 July 2027 before the project can be saved. The VVB cannot mark validation submitted, and the registry cannot press Validate, unless a linked Validation Report has conclusion `Positive`. Reject stays available. The rejected-project tab binds `edit_rejected_project`, and the rejected monitoring-report tabs bind `edit_rejected_report`.
-  - `VMR0017_v4.12.11_VCS-v5.0B.policy` (version `4.12.11`; `policyTag: VMR0017-v4.12.11-v5.0B`) — current v5.0B file, for projects with start date **on or after 1 July 2027** (`>= 2027-07-01`). Same section structure, calculation, validation-report gate and rejected-tab revise actions, with the v5.0B templates and the on-or-after date guard.
+  - `VMR0017_v4.12.12_VCS-v5.0A.policy` (version `4.12.12`; `policyTag: VMR0017-v4.12.12-v5.0A`) — current v5.0A file, for projects with start date **before 1 July 2027** (`< 2027-07-01`). The Project Description, Monitoring Report, Validation Report and Verification Report are the VCS v5.0A templates. Their sections are collapsible sub-schemas of those four forms. The 46 standalone section documents are not in this file. A document validator on project submission, and the same validator on rejected-project revise, rejects a start date on or after 1 July 2027 before the project can be saved. The VVB cannot mark validation submitted, and the registry cannot press Validate, unless a linked Validation Report has conclusion `Positive`. Reject stays available. The rejected-project tab binds `edit_rejected_project`, and the rejected monitoring-report tabs bind `edit_rejected_report`.
+  - `VMR0017_v4.12.13_VCS-v5.0B.policy` (version `4.12.13`; `policyTag: VMR0017-v4.12.13-v5.0B`) — current v5.0B file, for projects with start date **on or after 1 July 2027** (`>= 2027-07-01`). Same section structure, calculation, validation-report gate and rejected-tab revise actions, with the v5.0B templates and the on-or-after date guard.
 - **Manifest:** `policy.yml`
 - **Sub-calculation & architecture reference:** `docs/SUBCALCULATIONS.md`
 - **Test matrix, real registry comparison & walkthrough index:** `docs/TEST-DATA.md`
@@ -70,7 +70,7 @@ All emission quantification runs inside `vmr0017_engine` (**`mathBlock`: 0 chara
 
 ## Verification on Local Guardian 3.8.1
 
-The packaged `4.12.10` and `4.12.11` policies match the published policies in calculation, workflow logic and form conditions. Dry-run validation of both files returned `isValid: true` with 0 block errors.
+The packaged `4.12.12` and `4.12.13` policies match the published policies in calculation, workflow logic and form conditions. Dry-run validation of both files returned `isValid: true` with 0 block errors.
 
 | Check | Result on both current variants |
 | --- | --- |
@@ -115,13 +115,13 @@ Both current policy files are published on Hedera testnet from local Guardian 3.
 
 | Variant | Policy file | Policy ID | Policy topic | Instance topic | VCU token | Publish message |
 | --- | --- | --- | --- | --- | --- | --- |
-| VCS v5.0A | `VMR0017_v4.12.10_VCS-v5.0A.policy` | `6b38ab68250c0a7ab11db059` | [`0.0.12133448`](https://hashscan.io/testnet/topic/0.0.12133448) | [`0.0.12133473`](https://hashscan.io/testnet/topic/0.0.12133473) | [`0.0.12133472`](https://hashscan.io/testnet/token/0.0.12133472) | `1798876149.443036104` |
-| VCS v5.0B | `VMR0017_v4.12.11_VCS-v5.0B.policy` | `6b38af05250c0a7ab11dc4cf` | [`0.0.12133577`](https://hashscan.io/testnet/topic/0.0.12133577) | [`0.0.12133582`](https://hashscan.io/testnet/topic/0.0.12133582) | [`0.0.12133581`](https://hashscan.io/testnet/token/0.0.12133581) | `1798876955.283261979` |
+| VCS v5.0A | `VMR0017_v4.12.12_VCS-v5.0A.policy` | `6b393340dff06b6c181c863d` | [`0.0.12138474`](https://hashscan.io/testnet/topic/0.0.12138474) | [`0.0.12138542`](https://hashscan.io/testnet/topic/0.0.12138542) | [`0.0.12138541`](https://hashscan.io/testnet/token/0.0.12138541) | `1798911310.747325104` |
+| VCS v5.0B | `VMR0017_v4.12.13_VCS-v5.0B.policy` | `6b3933e0dff06b6c181c9ac1` | [`0.0.12138482`](https://hashscan.io/testnet/topic/0.0.12138482) | [`0.0.12138591`](https://hashscan.io/testnet/topic/0.0.12138591) | [`0.0.12138590`](https://hashscan.io/testnet/token/0.0.12138590) | `1798911529.870608104` |
 
 | Variant | Minted cases | Total supply (mirror node) | PP `0.0.12099949` | SR `0.0.12046651` |
 | --- | --- | ---: | ---: | ---: |
-| VCS v5.0A `4.12.10` | Rehabilitation hydro **7,188** + VCS 1774 **25,986** | [**33,174**](https://testnet.mirrornode.hedera.com/api/v1/tokens/0.0.12133472) | [**33,174**](https://testnet.mirrornode.hedera.com/api/v1/accounts/0.0.12099949/tokens?token.id=0.0.12133472) | 0 |
-| VCS v5.0B `4.12.11` | Rehabilitation hydro **7,188** + VCS 1774 **25,986** + two carry-forward runs of **25,985** each | [**85,144**](https://testnet.mirrornode.hedera.com/api/v1/tokens/0.0.12133581) | [**85,144**](https://testnet.mirrornode.hedera.com/api/v1/accounts/0.0.12099949/tokens?token.id=0.0.12133581) | 0 |
+| VCS v5.0A `4.12.12` | Rehabilitation hydro **7,188** + VCS 1774 **25,986** | [**33,174**](https://testnet.mirrornode.hedera.com/api/v1/tokens/0.0.12138541) | [**33,174**](https://testnet.mirrornode.hedera.com/api/v1/accounts/0.0.12099949/tokens?token.id=0.0.12138541) | 0 |
+| VCS v5.0B `4.12.13` | Rehabilitation hydro **7,188** + VCS 1774 **25,986** + two carry-forward runs of **25,985** each | [**85,144**](https://testnet.mirrornode.hedera.com/api/v1/tokens/0.0.12138590) | [**85,144**](https://testnet.mirrornode.hedera.com/api/v1/accounts/0.0.12099949/tokens?token.id=0.0.12138590) | 0 |
 
 On-chain mint results for both current policies:
 
@@ -129,7 +129,7 @@ On-chain mint results for both current policies:
 - VCS 1774 Bokhol Solar PV (EG_PJ 40,808 MWh, EF_CM 0.6798): BE = 27,741.2784, PE = 0, LE = 1,754.744, ER = **25,986.5344** tCO2e; minted **25,986** VCUs on v5.0A and on v5.0B. v5.0A uses the original 2024 monitoring period, which precedes 1 July 2027. v5.0B replays the same generation and emission-factor inputs in a post-cutover monitoring period. These are test executions using public registry data, not issuance claims.
 - The v5.0B supply of **85,144** VCUs is Rehabilitation hydro 7,188 + VCS 1774 25,986 + two additional runs of 25,985 VCUs each. The two additional runs tested the negative-emission carry-forward rule: a prior negative balance of 1 tCO2e was deducted before minting, reducing ER from 25,986.5344 to 25,985.5344 tCO2e and the floored mint from 25,986 to 25,985 VCUs.
 
-| Check on published policies | VCS v5.0A `4.12.10` | VCS v5.0B `4.12.11` |
+| Check on published policies | VCS v5.0A `4.12.12` | VCS v5.0B `4.12.13` |
 | --- | --- | --- |
 | Date guard | Start date `2028-01-15` refused: HTTP 422, `Field "projectStartDate": Value "2028-01-15" is not less than "2027-07-01"` | Start date `2026-01-15` refused: HTTP 422, `Field "startDate": Value "2026-01-15" is not greater than or equal to "2027-07-01"` |
 | Positive Validation Report | VVB submission and registry Validate without a Positive Validation Report did not validate the project; after the Positive report, the project became `Validated` | Same result |
@@ -144,7 +144,7 @@ On-chain mint results for both current policies:
 
 ### Superseded publications
 
-Versions `4.12.0` through `4.12.9`, including `4.12.8` and `4.12.9`, are superseded by `4.12.10` (VCS v5.0A) and `4.12.11` (VCS v5.0B). Only the current pair is included in this folder.
+Versions `4.12.0` through `4.12.9`, including `4.12.8` and `4.12.9`, are superseded by `4.12.12` (VCS v5.0A) and `4.12.13` (VCS v5.0B). Only the current pair is included in this folder.
 
 Historical export details for superseded publications are described in [docs/TEST-DATA.md](docs/TEST-DATA.md#3-integrity-record--replay).
 

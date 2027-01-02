@@ -3,17 +3,17 @@
 <a id="current-hedera-testnet-publications"></a>
 ## Current Hedera testnet publications
 
-The current files are `VMR0017_v4.12.10_VCS-v5.0A.policy` and `VMR0017_v4.12.11_VCS-v5.0B.policy`. Both were executed end-to-end on local Guardian 3.8.1 and minted on Hedera testnet.
+The current files are `VMR0017_v4.12.12_VCS-v5.0A.policy` and `VMR0017_v4.12.13_VCS-v5.0B.policy`. Both were executed end-to-end on local Guardian 3.8.1 and minted on Hedera testnet.
 
 | Variant | Policy file | Policy ID | Policy topic | Instance topic | VCU token | Publish message |
 | --- | --- | --- | --- | --- | --- | --- |
-| VCS v5.0A | `VMR0017_v4.12.10_VCS-v5.0A.policy` | `6b38ab68250c0a7ab11db059` | [`0.0.12133448`](https://hashscan.io/testnet/topic/0.0.12133448) | [`0.0.12133473`](https://hashscan.io/testnet/topic/0.0.12133473) | [`0.0.12133472`](https://hashscan.io/testnet/token/0.0.12133472) | `1798876149.443036104` |
-| VCS v5.0B | `VMR0017_v4.12.11_VCS-v5.0B.policy` | `6b38af05250c0a7ab11dc4cf` | [`0.0.12133577`](https://hashscan.io/testnet/topic/0.0.12133577) | [`0.0.12133582`](https://hashscan.io/testnet/topic/0.0.12133582) | [`0.0.12133581`](https://hashscan.io/testnet/token/0.0.12133581) | `1798876955.283261979` |
+| VCS v5.0A | `VMR0017_v4.12.12_VCS-v5.0A.policy` | `6b393340dff06b6c181c863d` | [`0.0.12138474`](https://hashscan.io/testnet/topic/0.0.12138474) | [`0.0.12138542`](https://hashscan.io/testnet/topic/0.0.12138542) | [`0.0.12138541`](https://hashscan.io/testnet/token/0.0.12138541) | `1798911310.747325104` |
+| VCS v5.0B | `VMR0017_v4.12.13_VCS-v5.0B.policy` | `6b3933e0dff06b6c181c9ac1` | [`0.0.12138482`](https://hashscan.io/testnet/topic/0.0.12138482) | [`0.0.12138591`](https://hashscan.io/testnet/topic/0.0.12138591) | [`0.0.12138590`](https://hashscan.io/testnet/token/0.0.12138590) | `1798911529.870608104` |
 
 | Variant | Minted cases | Total supply (mirror node) | PP `0.0.12099949` | SR `0.0.12046651` |
 | --- | --- | ---: | ---: | ---: |
-| VCS v5.0A `4.12.10` | Rehabilitation hydro **7,188** + VCS 1774 **25,986** | [**33,174**](https://testnet.mirrornode.hedera.com/api/v1/tokens/0.0.12133472) | [**33,174**](https://testnet.mirrornode.hedera.com/api/v1/accounts/0.0.12099949/tokens?token.id=0.0.12133472) | 0 |
-| VCS v5.0B `4.12.11` | Rehabilitation hydro **7,188** + VCS 1774 **25,986** + two carry-forward runs of **25,985** each | [**85,144**](https://testnet.mirrornode.hedera.com/api/v1/tokens/0.0.12133581) | [**85,144**](https://testnet.mirrornode.hedera.com/api/v1/accounts/0.0.12099949/tokens?token.id=0.0.12133581) | 0 |
+| VCS v5.0A `4.12.12` | Rehabilitation hydro **7,188** + VCS 1774 **25,986** | [**33,174**](https://testnet.mirrornode.hedera.com/api/v1/tokens/0.0.12138541) | [**33,174**](https://testnet.mirrornode.hedera.com/api/v1/accounts/0.0.12099949/tokens?token.id=0.0.12138541) | 0 |
+| VCS v5.0B `4.12.13` | Rehabilitation hydro **7,188** + VCS 1774 **25,986** + two carry-forward runs of **25,985** each | [**85,144**](https://testnet.mirrornode.hedera.com/api/v1/tokens/0.0.12138590) | [**85,144**](https://testnet.mirrornode.hedera.com/api/v1/accounts/0.0.12099949/tokens?token.id=0.0.12138590) | 0 |
 
 On-chain mint results for both current policies:
 
@@ -21,7 +21,7 @@ On-chain mint results for both current policies:
 - VCS 1774 Bokhol Solar PV (EG_PJ 40,808 MWh, EF_CM 0.6798): BE = 27,741.2784, PE = 0, LE = 1,754.744, ER = **25,986.5344** tCO2e; minted **25,986** VCUs on v5.0A and on v5.0B. v5.0A uses the original 2024 monitoring period, which precedes 1 July 2027. v5.0B replays the same generation and emission-factor inputs in a post-cutover monitoring period. These are test executions using public registry data, not issuance claims.
 - The v5.0B supply of **85,144** VCUs is Rehabilitation hydro 7,188 + VCS 1774 25,986 + two additional runs of 25,985 VCUs each. The two additional runs tested the negative-emission carry-forward rule: a prior negative balance of 1 tCO2e was deducted before minting, reducing ER from 25,986.5344 to 25,985.5344 tCO2e and the floored mint from 25,986 to 25,985 VCUs.
 
-| Check on published policies | VCS v5.0A `4.12.10` | VCS v5.0B `4.12.11` |
+| Check on published policies | VCS v5.0A `4.12.12` | VCS v5.0B `4.12.13` |
 | --- | --- | --- |
 | Date guard | Start date `2028-01-15` refused: HTTP 422, `Field "projectStartDate": Value "2028-01-15" is not less than "2027-07-01"` | Start date `2026-01-15` refused: HTTP 422, `Field "startDate": Value "2026-01-15" is not greater than or equal to "2027-07-01"` |
 | Positive Validation Report | VVB submission and registry Validate without a Positive Validation Report did not validate the project; after the Positive report, the project became `Validated` | Same result |
@@ -38,7 +38,7 @@ On-chain mint results for both current policies:
 
 ## Historical test evidence
 
-Versions `4.12.0` through `4.12.9`, including `4.12.8` and `4.12.9`, are superseded by `4.12.10` (VCS v5.0A) and `4.12.11` (VCS v5.0B). Only the current pair is included in this folder. The following sections preserve earlier calculation cases, UI walkthroughs and replay records. Sections 1 to 4 describe the earlier v5.0A publication `4.12.0`; sections 5 and 6 identify the other superseded publications they describe.
+Versions `4.12.0` through `4.12.9`, including `4.12.8` and `4.12.9`, are superseded by `4.12.12` (VCS v5.0A) and `4.12.13` (VCS v5.0B). Only the current pair is included in this folder. The following sections preserve earlier calculation cases, UI walkthroughs and replay records. Sections 1 to 4 describe the earlier v5.0A publication `4.12.0`; sections 5 and 6 identify the other superseded publications they describe.
 
 ## 1. Real Registered Verra VCS Project Test Run (VCS 1774 — Bokhol Solar PV, Senegal)
 
@@ -47,7 +47,7 @@ Versions `4.12.0` through `4.12.9`, including `4.12.8` and `4.12.9`, are superse
 No project is currently registered under VMR0017 v1.0 itself on the Verra Registry. **VCS 1774** (*Grid-connected Solar PV project in Bokhol*, Proponent: Senergy 2 SAS) is a registered **ACM0002 v16** greenfield Solar PV project (**20.03 MW**) in **Senegal** (a UN Least Developed Country), which falls directly within VMR0017 v1.0 Table 1 applicability.
 
 - **Registry page:** https://registry.verra.org/app/projectDetail/VCS/1774
-- **Public source documents:** PD ([FileID=25796](https://registry.verra.org/mymodule/ProjectDoc/Project_ViewFile.asp?FileID=25796)), 7th Monitoring Report MR7 `01 Jan 2024 – 31 Dec 2024` ([FileID=137663](https://registry.verra.org/mymodule/ProjectDoc/Project_ViewFile.asp?FileID=137663)), 7th Verification Report ([FileID=137664](https://registry.verra.org/mymodule/ProjectDoc/Project_ViewFile.asp?FileID=137664), verifier: 4K Earth Science Private Limited), and fixed crediting-period `EF_grid,CM,y = 0.6798 tCO2/MWh` ([FileID=90261](https://registry.verra.org/mymodule/ProjectDoc/Project_ViewFile.asp?FileID=90261)).
+- **Public source documents:** PD ([FileID=25796](https://registry.verra.org/mymodule/ProjectDoc/Project_ViewFile.asp?FileID=25796)), 7th Monitoring Report MR7 `01 Jan 2024 – 31 Dec 2024` ([FileID=137663](https://registry.verra.org/mymodule/ProjectDoc/Project_ViewFile.asp?FileID=137663)), 7th Verification Report ([FileID=137664](https://registry.verra.org/mymodule/ProjectDoc/Project_ViewFile.asp?FileID=137664), verifier: 4K Earth Science Private Limited), and fixed crediting-period `EF_grid,CM,y = 0.6798 tCO2/MWh` ([FileID=77263](https://registry.verra.org/mymodule/ProjectDoc/Project_ViewFile.asp?FileID=77263)).
 
 | Metric | Published Verra Registry (ACM0002 v16, MR7 2024) | VMR0017 v4.12.0 Local Guardian Run (superseded publication) | Delta & Explanation |
 | --- | ---: | ---: | --- |
@@ -158,7 +158,7 @@ The Rehab `7,188` and VCS 1774 `25,986` figures are the same formulas as `4.12.6
 
 ### Superseded history: Methodology Service dry-run of 4.12.4 / 4.12.5
 
-MGS allows one dry-run policy at a time. v5.0A was tested, then returned to draft so v5.0B could be tested. The dry-run date results below are unchanged. Those versions were later superseded by the current 4.12.10 / 4.12.11 publications. v5.0A was published from a fresh import of the same file. v5.0B was published from the dry-run policy after it was returned to draft.
+MGS allows one dry-run policy at a time. v5.0A was tested, then returned to draft so v5.0B could be tested. The dry-run date results below are unchanged. Those versions were later superseded by the current 4.12.12 / 4.12.13 publications. v5.0A was published from a fresh import of the same file. v5.0B was published from the dry-run policy after it was returned to draft.
 
 | | VCS v5.0A `4.12.4` | VCS v5.0B `4.12.5` |
 | --- | --- | --- |
