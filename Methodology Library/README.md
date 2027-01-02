@@ -209,7 +209,7 @@ Also see CET & CRU (Tymlez) under [Other](<Other>) and US Landfill under [Climat
   - [VM0046 Methodology for Reducing Food Loss and Waste v1.0](<DLT Earth Methodology Bounty Programme/Verra/VM0046 Methodology for Reducing Food Loss and Waste v1.0/README.md>)
   - [VM0047 Afforestation, Reforestation, and Revegetation v1.1](<DLT Earth Methodology Bounty Programme/Verra/VM0047 Afforestation, Reforestation, and Revegetation v1.1/README.md>)
   - [VMR0017 Grid-connected electricity generation from renewable sources (ACM0002 Revision) v1.0](<DLT Earth Methodology Bounty Programme/Verra/VMR0017 Grid-connected electricity generation from renewable sources (ACM0002 Revision) v1.0/README.md>)
-    - [Candidate 1](<DLT Earth Methodology Bounty Programme/Verra/VMR0017 Grid-connected electricity generation from renewable sources (ACM0002 Revision) v1.0/Candidate 1/Readme.md>)
+    - [Candidate 1](<DLT Earth Methodology Bounty Programme/Verra/VMR0017 Grid-connected electricity generation from renewable sources (ACM0002 Revision) v1.0/Candidate 1/README.md>)
 
 ## Community Contributions
 

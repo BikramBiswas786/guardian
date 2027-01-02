@@ -86,9 +86,14 @@ No project is currently registered under VMR0017 v1.0 itself on the Verra Regist
 
 ## 4. UI Walkthrough Screenshots & Video
 
-- **Walkthrough video:** `docs/ui/vmr0017-v4.12.0-walkthrough.mp4`
-- **Screenshots:** `docs/ui/13-pp-projects-both.png` through `docs/ui/21-sr-trustchain-25986.png` (plus `09`–`12`).
+The following illustrative dry-run screenshots show the workflow. Current published identifiers and balances are listed in [Current Hedera testnet publications](#current-hedera-testnet-publications).
 
+- [02-vcs-form.png](ui/02-vcs-form.png) — Sections of a VCS v5.0 document form
+- [13-pp-projects-both.png](ui/13-pp-projects-both.png) — Project Participant view of validated projects
+- [14-pp-reports-er-and-dup-rejected.png](ui/14-pp-reports-er-and-dup-rejected.png) — Monitoring reports, including rejected duplicate periods
+- [16-vvb-reports-queue.png](ui/16-vvb-reports-queue.png) — VVB verification and validation actions
+- [19-sr-vps-minted-7188-and-25986.png](ui/19-sr-vps-minted-7188-and-25986.png) — Verifiable presentations for 7,188 and 25,986 minted VCUs
+- [20-sr-trustchain.png](ui/20-sr-trustchain.png) — Trust chain for 7,188 VCUs
 
 ## 5. Superseded VCS v5.0B Publication (`v4.12.1`, superseded by `4.12.3`)
 
