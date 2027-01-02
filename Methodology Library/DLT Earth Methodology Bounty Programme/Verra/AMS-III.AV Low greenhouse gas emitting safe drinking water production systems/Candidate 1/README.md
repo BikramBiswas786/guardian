@@ -21,6 +21,8 @@ Guardian policy for Verra VMR0015 v1.0, used with CDM AMS-III.AV v09.0, VT0010, 
 | [methodology/](methodology/README.md) | Official VMR0015 v1.0 methodology and the documents it cites, with source links and versions. |
 | [datasets/](datasets/README.md) | Excel calculation datasets with formulas, inputs and comparisons against Guardian results, including VCS 5771. |
 
+Template effective dates: The template files are shipped exactly as published by Verra and are not edited. Six of them state that v5.0A applies to a project start date before 1 January 2027, because they were issued before Verra moved the VCS Version 5 effective date to 1 July 2027 (Verra, "New Effective Date for VCS Version 5", 27 October 2026, https://verra.org/new-effective-date-for-vcs-version-5/). The policies apply the current rule: v5.0A for a project start date before 1 July 2027 and v5.0B for a start date on or after 1 July 2027, enforced at runtime by the project start-date guard.
+
 ## Roles
 
 - **Project Proponent** creates the project description, the monitoring report and the VCU request.
